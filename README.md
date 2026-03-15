@@ -1,10 +1,9 @@
-#This readme is outdated. 
+# This readme is outdated. 
 Must write new one.
 
-# Nudny Baseline 
+# Nudny NRL
 
-This is baseline for future modules/application
-It is responsible for building, testing and code quality.
+This is nudny neural network module
 
 ## Bulding
 
