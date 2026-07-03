@@ -1,11 +1,15 @@
 
 cc_library(
-	name = "nudny-baseline",
+	name = "nudny-nrl",
 	srcs = [
-		"src/base/base.cpp",
+		"src/nrl/network.cpp",
+		"src/nrl/tensor.cpp",
 	],
 	hdrs = [
-		"include/nudny/base.hpp",
+		"include/nudny/nrl/network.hpp",
+		"include/nudny/nrl/neuron.hpp",
+		"include/nudny/nrl.hpp",
+		"include/nudny/nrl/tensor.hpp",
 	],
 	includes = [
 		"include",
@@ -19,11 +23,11 @@ cc_library(
 )
 
 cc_test(
-	name = "nudny-baseline-test",
+	name = "nudny-nrl-test",
 	includes = ["test/include"],
 	srcs = glob([
-		"test/include/nudny_base_test.hpp",
-		"test/src/nudny_base_test.cpp"
+		"test/include/nudny/nrl/tensor_test.hpp",
+		"test/src/nudny/nrl/tensor_test.cpp"
 	]),
 	copts = [
 		"-Wall",
@@ -31,7 +35,7 @@ cc_test(
 		"-Wpedantic",
 	],
 	deps = [
-		":nudny-baseline",
+		":nudny-nrl",
 		"@googletest//:gtest_main",
 		"@nlohmann_json//:json",
 	],
@@ -41,7 +45,7 @@ cc_binary(
 	name = "app",
 	srcs = [ "src/main.cpp"	],
 	deps = [ 
-		":nudny-baseline",
+		":nudny-nrl",
 		"@nlohmann_json//:json"
 	],
 )
