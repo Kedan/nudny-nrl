@@ -1,7 +1,11 @@
 #pragma once
 
+#include <string>
 #include <vector>
 #include <mdspan>
+#include <memory>
+#include <ostream>
+#include <stdexcept>
 
 namespace nd::nrl {
 	template<typename T>

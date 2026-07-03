@@ -1,4 +1,4 @@
-#include <nrl/network.hpp>
+#include <nudny/nrl/network.hpp>
 
 namespace nd::nrl {
 }

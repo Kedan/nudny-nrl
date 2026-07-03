@@ -1,5 +1,5 @@
 #pragma once
-#include <nrl/tensor.hpp>
+#include <nudny/nrl/tensor.hpp>
 
 namespace nd::nrl {
 	class Network {
