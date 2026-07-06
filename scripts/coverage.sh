@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-MOD_NAME=nudny-baseline-test
+MOD_NAME=nudny-nrl-test
 
 set -euo pipefail
 
